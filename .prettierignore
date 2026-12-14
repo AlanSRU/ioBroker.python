@@ -18,6 +18,11 @@ src-admin/package.json
 package-lock.json
 src-admin/package-lock.json
 
+# The same for io-package.json: the release script's ioBroker plugin writes it back with two spaces
+# when it bumps the version and adds the translated news. That is exactly what kept 0.0.7 from
+# reaching npm -- the release commit reindented the file, and the lint step refused it.
+io-package.json
+
 # Prose and hand-aligned tables. The help dialog renders these with our own renderer, the column
 # widths in them were set by hand, and none of it gains anything from being reflowed.
 *.md

@@ -3,6 +3,11 @@
 	Placeholder for the next version (at the beginning of the line):
 	## **WORK IN PROGRESS**
 -->
+## **WORK IN PROGRESS**
+* (@GermanBluefox) Requires js-controller 8.0.0, the first release that starts Python adapters, and py-controller 0.1.2. Admin 7.6.20 is declared as well.
+* (@GermanBluefox) Brings the changes of 0.0.7, which never reached npm because its release stopped in CI: the central credentials are available in the scripts as `SECRETS` (for example `SECRETS.CameraPassword.key`), with completion in the editor and in the API stub. Requires Python SDK 0.11.0; py-controller rebuilds the environment once.
+* (@GermanBluefox) Updated the admin dependencies, among them a DOMPurify fix that comes with the editor
+
 ## 0.0.7 (2026-09-20)
 * (@GermanBluefox) The central credentials (`system.credentials.*`) are available in the scripts as `SECRETS`, the same way the javascript adapter exposes them: `SECRETS.CameraPassword.key`. Editing a credential in the admin UI reaches the running scripts immediately. Can be switched off per instance.
 * (@GermanBluefox) The editor offers the stored credentials after `SECRETS.` and that credential's fields after the next dot. The API stub describes `SECRETS` as well, so PyCharm, IntelliJ IDEA and VS Code complete it for scripts edited outside the tab.
