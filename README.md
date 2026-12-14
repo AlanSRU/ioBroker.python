@@ -373,7 +373,7 @@ Honest list, in the order I would tackle it:
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.0.8 (2026-12-14)
 * (@GermanBluefox) Requires js-controller 8.0.0, the first release that starts Python adapters, and py-controller 0.1.2. Admin 7.6.20 is declared as well.
 * (@GermanBluefox) Brings the changes of 0.0.7, which never reached npm because its release stopped in CI: the central credentials are available in the scripts as `SECRETS` (for example `SECRETS.CameraPassword.key`), with completion in the editor and in the API stub. Requires Python SDK 0.11.0; py-controller rebuilds the environment once.
 * (@GermanBluefox) Updated the admin dependencies, among them a DOMPurify fix that comes with the editor
