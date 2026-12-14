@@ -5,15 +5,21 @@
         "_hint": {
             "type": "staticText",
             "newLine": true,
+            "xs": 12,
             "sm": 12,
+            "md": 12,
+            "lg": 12,
+            "xl": 12,
             "text": "Scripts are written and managed in the \"Python scripts\" tab, not here."
         },
         "blockedWarnSeconds": {
             "type": "number",
             "newLine": true,
+            "xs": 12,
             "sm": 12,
             "md": 6,
             "lg": 4,
+            "xl": 4,
             "min": 0.2,
             "max": 60,
             "step": 0.1,
@@ -24,9 +30,11 @@
         "maxLogLines": {
             "type": "number",
             "newLine": true,
+            "xs": 12,
             "sm": 12,
             "md": 6,
             "lg": 4,
+            "xl": 4,
             "min": 50,
             "max": 5000,
             "step": 50,
@@ -36,9 +44,11 @@
         "enableSecrets": {
             "type": "checkbox",
             "newLine": true,
+            "xs": 12,
             "sm": 12,
             "md": 6,
             "lg": 4,
+            "xl": 4,
             "default": true,
             "label": "Allow scripts to read the credentials",
             "help": "The credentials of the central store are available to the scripts, for example SECRETS.CameraPassword.key"
@@ -47,20 +57,32 @@
             "type": "header",
             "size": 2,
             "newLine": true,
+            "xs": 12,
             "sm": 12,
+            "md": 12,
+            "lg": 12,
+            "xl": 12,
             "text": "Python packages"
         },
         "userPackages": {
             "type": "chips",
             "newLine": true,
+            "xs": 12,
             "sm": 12,
+            "md": 12,
+            "lg": 12,
+            "xl": 12,
             "label": "Additional packages",
             "help": "Packages your scripts import, beyond the standard library. A name with optional extras and version: requests, numpy>=1.26, httpx[http2]. Press Enter after each one."
         },
         "_packagesHint": {
             "type": "staticText",
             "newLine": true,
+            "xs": 12,
             "sm": 12,
+            "md": 12,
+            "lg": 12,
+            "xl": 12,
             "text": "Saving this rebuilds the Python environment: py-controller stops this instance, installs, and starts it again. That takes seconds to minutes; while it runs, the py-controller instance settings show what it is doing, and so does the log."
         }
     }

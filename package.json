@@ -33,7 +33,8 @@
     "release": "release-script",
     "release-patch": "release-script patch --yes",
     "release-minor": "release-script minor --yes",
-    "release-major": "release-script major --yes"
+    "release-major": "release-script major --yes",
+    "test:integration": "node -e \"console.log('No harness integration test: a Python adapter needs its virtual environment first. See the python-tests job.')\""
   },
   "files": [
     "io-package.json",

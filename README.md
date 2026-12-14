@@ -368,6 +368,33 @@ Honest list, in the order I would tackle it:
 6. **Editor niceties.** Autocomplete, the folder tree, rename and formatting are in. What is still
    missing is a diff against the stored version and a search across all scripts.
 
+## Changelog
+<!--
+	Placeholder for the next version (at the beginning of the line):
+	### **WORK IN PROGRESS**
+-->
+### **WORK IN PROGRESS**
+* (@GermanBluefox) Requires js-controller 8.0.0, the first release that starts Python adapters, and py-controller 0.1.2. Admin 7.6.20 is declared as well.
+* (@GermanBluefox) Brings the changes of 0.0.7, which never reached npm because its release stopped in CI: the central credentials are available in the scripts as `SECRETS` (for example `SECRETS.CameraPassword.key`), with completion in the editor and in the API stub. Requires Python SDK 0.11.0; py-controller rebuilds the environment once.
+* (@GermanBluefox) Updated the admin dependencies, among them a DOMPurify fix that comes with the editor
+* (@GermanBluefox) The instance settings lay out properly on every screen size, and the Python package settings are translated
+
+### 0.0.7 (2026-09-20)
+* (@GermanBluefox) The central credentials (`system.credentials.*`) are available in the scripts as `SECRETS`, the same way the javascript adapter exposes them: `SECRETS.CameraPassword.key`. Editing a credential in the admin UI reaches the running scripts immediately. Can be switched off per instance.
+* (@GermanBluefox) The editor offers the stored credentials after `SECRETS.` and that credential's fields after the next dot. The API stub describes `SECRETS` as well, so PyCharm, IntelliJ IDEA and VS Code complete it for scripts edited outside the tab.
+* (@GermanBluefox) Requires Python SDK 0.11.0, which brings the decryption of the stored credentials with it instead of leaving it to an optional extra. py-controller rebuilds the environment once.
+
+### 0.0.6 (2026-09-18)
+* (@GermanBluefox) Better logging
+* (@GermanBluefox) Requires Python SDK 0.10.0, the release that checks user permissions. An existing environment is rebuilt once by py-controller.
+* (@GermanBluefox) Repaired the release pipeline, which had not published since 0.0.3: the admin sources are formatted, package.json is left to npm and the release script, io-package.json follows the version again, and the admin config matches its schema
+
+### 0.0.2 (2026-09-06)
+* (@GermanBluefox) Added prettier
+
+### 0.0.1 (2026-09-04)
+* (@GermanBluefox) Initial release
+
 ## Trademark
 
 `admin/python.svg` is the adapter's icon: the official Python logo inside a pair of braces. The

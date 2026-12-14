@@ -48,11 +48,10 @@ jobs:
                   node-version: ${{ matrix.node-version }}
                   build: true
                   os: ${{ matrix.os }}
-                  # This adapter has no harness-based integration test, and cannot have one yet:
-                  # starting it needs a built virtual environment, which the harness has no way to
-                  # provide. Its real tests are Python and run in the job below. The action would
-                  # otherwise call `npm run test:integration` unconditionally.
-                  integration-test-command: "echo 'no harness integration test -- see the python-tests job'"
+                  # The action runs `npm run test:integration`. This adapter has no harness-based
+                  # integration test and cannot have one yet: starting it needs a built virtual
+                  # environment, which the harness has no way to provide. The script in package.json
+                  # says so; the real tests are Python and run in the job below.
 
     # TODO: To enable automatic npm releases, create a token on npmjs.org
     # Enter this token as a GitHub secret (with name NPM_TOKEN) in the repository options
