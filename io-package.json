@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "python",
-    "version": "0.0.9",
+    "version": "0.0.10",
     "titleLang": {
       "en": "Python",
       "de": "Python",
@@ -65,6 +65,19 @@
       "license": "MIT"
     },
     "news": {
+      "0.0.10": {
+        "en": "The instance gets the channel `info`, the parent object of `info.connection`, which was missing",
+        "de": "Die Instanz erhält den Kanal `info`, das übergeordnete Objekt von `info.connection`, das fehlte",
+        "ru": "Экземпляр получает канал `info`, родительский объект `info.connection`, который отсутствовал",
+        "pt": "A instância obtém o canal `info`, o objeto pai de `info.connection`, que faltava",
+        "nl": "De instantie krijgt het kanaal `info`, het bovenliggende object van `info.connection`, dat ontbrak",
+        "fr": "L'instance obtient la chaîne « info », l'objet parent de « info.connection », qui manquait",
+        "it": "L'istanza ottiene il canale `info`, l'oggetto padre di `info.connection`, che mancava",
+        "es": "La instancia obtiene el canal `info`, el objeto principal de `info.connection`, que faltaba",
+        "pl": "Instancja pobiera kanał `info`, obiekt nadrzędny `info.connection`, którego brakowało",
+        "uk": "Екземпляр отримує канал `info`, батьківський об'єкт `info.connection`, який відсутній",
+        "zh-cn": "该实例获取频道 “info”，这是 “info.connection” 的父对象，但该频道丢失了"
+      },
       "0.0.9": {
         "en": "`common.main` is gone from io-package.json: js-controller 8.0.2 takes the start file of a Python adapter from `main` in package.json, like for every other adapter. Requires js-controller 8.0.2\nThe script editor tab is translated into all eleven admin languages; it knew only English, German and Russian",
         "de": "`common.main` ist weg von io-package.json: js-controller 8.0.2 nimmt die Startdatei eines Python-Adapters von `main` in package.json, wie bei jedem anderen Adapter. Benötigt JS-Controller 8.0.2\nDer Skripteditor ist in alle elf Admin-Sprachen übersetzt; er kannte nur Englisch, Deutsch und Russisch",

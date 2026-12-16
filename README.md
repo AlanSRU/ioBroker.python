@@ -374,7 +374,7 @@ Honest list, in the order I would tackle it:
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.0.10 (2026-12-16)
 * (@GermanBluefox) The instance gets the channel `info`, the parent object of `info.connection`, which was missing
 
 ### 0.0.9 (2026-12-16)
