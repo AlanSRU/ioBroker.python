@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "python",
-    "version": "0.0.8",
+    "version": "0.0.9",
     "titleLang": {
       "en": "Python",
       "de": "Python",
@@ -65,6 +65,19 @@
       "license": "MIT"
     },
     "news": {
+      "0.0.9": {
+        "en": "`common.main` is gone from io-package.json: js-controller 8.0.2 takes the start file of a Python adapter from `main` in package.json, like for every other adapter. Requires js-controller 8.0.2\nThe script editor tab is translated into all eleven admin languages; it knew only English, German and Russian",
+        "de": "`common.main` ist weg von io-package.json: js-controller 8.0.2 nimmt die Startdatei eines Python-Adapters von `main` in package.json, wie bei jedem anderen Adapter. Benötigt JS-Controller 8.0.2\nDer Skripteditor ist in alle elf Admin-Sprachen übersetzt; er kannte nur Englisch, Deutsch und Russisch",
+        "ru": "`common.main` ушёл из io-package.json: js-controller 8.0.2 принимает стартовый файл адаптера Python из `main` в package.json, как и любой другой адаптер. Требуется js-контроллер 8.0.2\nВкладка редактора сценариев переведена на все одиннадцать языков администратора; она знала только английский, немецкий и русский",
+        "pt": "`common.main` saiu de io-package.json: js-controller 8.0.2 pega o arquivo inicial de um adaptador Python de `main` em package.json, como todo adaptador. Requer js-controller 8.0.2\nA aba do editor de scripts é traduzida para os onze idiomas de administração; só sabia inglês, alemão e russo",
+        "nl": "`common.main` is verdwenen van io-package.json: js-controller 8.0.2 neemt het startbestand van een Python-adapter over van `main` in package.json, zoals voor elke andere adapter. Vereist js-controller 8.0.2\nHet tabblad van de scripteditor is vertaald in alle elf admintalen; het kende alleen Engels, Duits en Russisch.",
+        "fr": "`common.main` a disparu de io-package.json : js-controller 8.0.2 prend le fichier de démarrage d'un adaptateur Python depuis « main » dans package.json, comme tous les autres. Nécessite JS-Controller 8.0.2\nL'onglet éditeur de script est traduit dans les onze langues d'administration ; il ne connaissait que l'anglais, l'allemand et le russe",
+        "it": "`common.main` è passato da io-package.json: js-controller 8.0.2 prende il file iniziale di un adattatore Python da `main` in package.json, come ogni altro. Richiede js-controller 8.0.2\nLa scheda Script Editor è tradotta in tutte le undici lingue di amministrazione; solo inglese, tedesco e russo",
+        "es": "`common.main` ha desaparecido de io-package.json: js-controller 8.0.2 toma el archivo de inicio de un adaptador de Python de `main` en package.json, como cualquier otro adaptador. Requiere js-controller 8.0.2\nLa pestaña del editor de guiones está traducida a los once idiomas de administración; solo sabía inglés, alemán y ruso",
+        "pl": "`common.main` zniknął z io-package.json: js-controller 8.0.2 pobiera plik startowy adaptera Pythona z `main` w package.json, jak w przypadku każdego innego adaptera. Wymaga js-controller 8.0.2\nKarta edytora skryptów jest przetłumaczona na wszystkie jedenaście języków administratora; znała tylko angielski, niemiecki i rosyjski",
+        "uk": "`common.main` зникло з io-package.json: js-controller 8.0.2 бере стартовий файл адаптера Python з `main` у package.json, як і для кожного іншого адаптера. Потрібен js-контролер 8.0.2\nВкладка редактора сценаріїв перекладена на всі одинадцять мов адміністратора; вона знала лише англійську, німецьку та російську",
+        "zh-cn": "`common.main` 已经从 io-package.json 中消失了：js-controller 8.0.2 从 package.json 的 `main` 中获取一个 Python 适配器的启动文件，就像其他所有适配器一样。需要 js-Controller 8.0.2\n脚本编辑器选项卡已翻译成所有十一种管理语言；它只知道英语、德语和俄语"
+      },
       "0.0.8": {
         "en": "Requires js-controller 8.0.0, the first release that starts Python adapters, and py-controller 0.1.2. Admin 7.6.20 is declared as well.\nBrings the changes of 0.0.7, which never reached npm because its release stopped in CI: the central credentials are available in the scripts as `SECRETS` (for example `SECRETS.CameraPassword.key`), with completion in the editor and in the API stub. Requires Python SDK 0.11.0; py-controller rebuilds the environment once.\nUpdated the admin dependencies, among them a DOMPurify fix that comes with the editor\nThe instance settings lay out properly on every screen size, and the Python package settings are translated",
         "de": "Benötigt js-controller 8.0.0, die erste Version, die Python-Adapter startet, und py-controller 0.1.2. Admin 7.6.20 ist auch gemeldet.\nÄndert 0.0.7, das nie npm erreichte, weil es in CI gestoppt wurde: Die zentralen Zugangsdaten sind in den Skripten als `SECRETS` (z. B. `Secrets.cameraPassword.key`) verfügbar, ergänzt im Editor und im API-Stub. Benötigt Python SDK 0.11.0; py-controller baut die Umgebung einmal um.\nAdmin-Abhängigkeiten aktualisiert, darunter ein DOMPurify-Fix im Editor\nDie Instanzeinstellungen sind auf jeder Bildschirmgröße korrekt und das Python-Paket ist übersetzt",

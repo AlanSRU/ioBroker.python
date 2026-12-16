@@ -374,7 +374,7 @@ Honest list, in the order I would tackle it:
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.0.9 (2026-12-16)
 * (@GermanBluefox) `common.main` is gone from io-package.json: js-controller 8.0.2 takes the start file of a Python adapter from `main` in package.json, like for every other adapter. Requires js-controller 8.0.2
 * (@GermanBluefox) The script editor tab is translated into all eleven admin languages; it knew only English, German and Russian
 
